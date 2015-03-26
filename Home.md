@@ -1,4 +1,4 @@
-# **Swetarts**
+# **Swetarts™**
 
 
 ### Project: Comic Book DataBase Website (CBDB)
