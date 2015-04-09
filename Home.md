@@ -1,7 +1,7 @@
 # **Swetarts™**
 
 
-### Project: Comic Book DataBase Website (CBDB)
+### Project: Comic Book Database (CBDb)
 
 ##### Group Members:
 * Max Brown   
